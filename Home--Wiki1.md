@@ -1,0 +1,8 @@
+Welcome to the TMG-DS wiki!
+
+Attempting [link to a Dropbox document](https://www.dropbox.com/s/dll86verldm87a5/Getting%20Started.pdf?dl=0):
+https://www.dropbox.com/s/dll86verldm87a5/Getting%20Started.pdf?dl=0. 
+
+Attempting a link to the README.
+
+Attempting a link to another Wiki page in the repository.
